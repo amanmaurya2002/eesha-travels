@@ -18,6 +18,7 @@ export default {
       fontFamily: {
         body: ['Literata', 'serif'],
         headline: ['Belleza', 'sans-serif'],
+        spooky: ['Eater', 'cursive'],
         code: ['monospace'],
       },
       colors: {

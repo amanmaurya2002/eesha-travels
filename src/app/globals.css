@@ -4,73 +4,73 @@
 
 @layer base {
   :root {
-    --background: 36 40% 96%;
-    --foreground: 224 71% 4%;
-    --card: 36 40% 96%;
-    --card-foreground: 224 71% 4%;
-    --popover: 36 40% 96%;
-    --popover-foreground: 224 71% 4%;
-    --primary: 29 26% 67%;
-    --primary-foreground: 29 26% 10%;
-    --secondary: 36 20% 90%;
-    --secondary-foreground: 224 71% 4%;
-    --muted: 36 20% 90%;
-    --muted-foreground: 224 71% 35%;
-    --accent: 140 35% 52%;
-    --accent-foreground: 140 35% 5%;
+    --background: 260 15% 8%;
+    --foreground: 36 40% 96%;
+    --card: 260 20% 12%;
+    --card-foreground: 36 40% 96%;
+    --popover: 260 15% 8%;
+    --popover-foreground: 36 40% 96%;
+    --primary: 25 90% 60%;
+    --primary-foreground: 260 15% 8%;
+    --secondary: 260 30% 15%;
+    --secondary-foreground: 36 40% 96%;
+    --muted: 260 25% 18%;
+    --muted-foreground: 36 40% 70%;
+    --accent: 25 90% 60%;
+    --accent-foreground: 260 15% 8%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 29 26% 80%;
-    --input: 29 26% 85%;
-    --ring: 140 35% 52%;
+    --border: 260 25% 25%;
+    --input: 260 25% 25%;
+    --ring: 25 90% 60%;
     --chart-1: 12 76% 61%;
     --chart-2: 173 58% 39%;
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
     --radius: 0.5rem;
-    --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 240 5.9% 10%;
-    --sidebar-primary-foreground: 0 0% 98%;
-    --sidebar-accent: 240 4.8% 95.9%;
-    --sidebar-accent-foreground: 240 5.9% 10%;
-    --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 260 15% 8%;
+    --sidebar-foreground: 36 40% 96%;
+    --sidebar-primary: 25 90% 60%;
+    --sidebar-primary-foreground: 260 15% 8%;
+    --sidebar-accent: 260 25% 18%;
+    --sidebar-accent-foreground: 36 40% 96%;
+    --sidebar-border: 260 25% 25%;
+    --sidebar-ring: 25 90% 60%;
   }
   .dark {
-    --background: 224 71% 4%;
+    --background: 260 15% 8%;
     --foreground: 36 40% 96%;
-    --card: 224 71% 4%;
+    --card: 260 20% 12%;
     --card-foreground: 36 40% 96%;
-    --popover: 224 71% 4%;
+    --popover: 260 15% 8%;
     --popover-foreground: 36 40% 96%;
-    --primary: 29 26% 67%;
-    --primary-foreground: 29 26% 10%;
-    --secondary: 224 71% 10%;
+    --primary: 25 90% 60%;
+    --primary-foreground: 260 15% 8%;
+    --secondary: 260 30% 15%;
     --secondary-foreground: 36 40% 96%;
-    --muted: 224 71% 10%;
+    --muted: 260 25% 18%;
     --muted-foreground: 36 40% 70%;
-    --accent: 140 35% 52%;
-    --accent-foreground: 140 35% 5%;
-    --destructive: 0 62.8% 30.6%;
+    --accent: 25 90% 60%;
+    --accent-foreground: 260 15% 8%;
+    --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 224 71% 15%;
-    --input: 224 71% 15%;
-    --ring: 140 35% 52%;
+    --border: 260 25% 25%;
+    --input: 260 25% 25%;
+    --ring: 25 90% 60%;
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
-    --sidebar-background: 240 5.9% 10%;
-    --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 224.3 76.3% 48%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 240 3.7% 15.9%;
-    --sidebar-accent-foreground: 240 4.8% 95.9%;
-    --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 217.2 91.2% 59.8%;
+    --sidebar-background: 260 15% 8%;
+    --sidebar-foreground: 36 40% 96%;
+    --sidebar-primary: 25 90% 60%;
+    --sidebar-primary-foreground: 260 15% 8%;
+    --sidebar-accent: 260 25% 18%;
+    --sidebar-accent-foreground: 36 40% 96%;
+    --sidebar-border: 260 25% 25%;
+    --sidebar-ring: 25 90% 60%;
   }
 }
 
@@ -111,5 +111,66 @@
 
   .mobile-menu-panel * {
     color: inherit !important;
+  }
+
+  /* Halloween animations */
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes glow {
+    0%, 100% {
+      text-shadow: 0 0 5px hsl(25, 90%, 60%), 0 0 10px hsl(25, 90%, 60%), 0 0 15px hsl(25, 90%, 60%);
+    }
+    50% {
+      text-shadow: 0 0 10px hsl(25, 90%, 60%), 0 0 20px hsl(25, 90%, 60%), 0 0 30px hsl(25, 90%, 60%);
+    }
+  }
+
+  @keyframes pulse-orange {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(251, 133, 60, 0.7);
+    }
+    50% {
+      box-shadow: 0 0 0 10px rgba(251, 133, 60, 0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite;
+  }
+
+  .animate-pulse-orange {
+    animation: pulse-orange 2s ease-in-out infinite;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+
+  /* Spooky gradient text */
+  .halloween-gradient {
+    background: linear-gradient(180deg, hsl(25, 90%, 60%) 0%, hsl(25, 90%, 50%) 50%, hsl(260, 60%, 60%) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }

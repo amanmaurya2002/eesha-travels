@@ -42,7 +42,7 @@ export default function Header() {
   }, [isMobileMenuOpen]);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-transparent backdrop-blur supports-[backdrop-filter]:bg-background/10">
+    <header className="sticky top-0 z-50 w-full border-b border-orange-900/40 bg-transparent backdrop-blur supports-[backdrop-filter]:bg-background/10 shadow-lg shadow-orange-900/20">
       <div className="p-1 container flex h-16 max-w-7xl items-center justify-between">
         <Link href="/" className="flex items-center">
           <Image
